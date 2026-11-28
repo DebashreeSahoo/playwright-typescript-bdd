@@ -18,7 +18,11 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: 22
-
+      - name: Debug repository files
+        run: |
+          pwd
+          ls -la
+          find . -name package.json -not -path '*/node_modules/*'
       - name: Install dependencies
         run: npm install
 
