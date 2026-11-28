@@ -2,6 +2,7 @@
   "name": "playwright-typescript-bdd",
   "version": "1.0.0",
   "private": true,
+"description": "Playwright TypeScript Cucumber BDD learning project",
   "scripts": {
     "test:bdd": "cucumber-js --require-module ts-node/register --require features/**/*.steps.ts features/**/*.feature",
     "typecheck": "tsc --noEmit"
